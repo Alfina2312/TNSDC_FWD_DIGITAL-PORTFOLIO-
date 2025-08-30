@@ -1,0 +1,71 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: #fffaf5;
+
+  color: #333;
+
+  text-align: center;
+
+}
+
+header {
+
+  background: #f7d9e3;
+
+  padding: 20px;
+
+}
+
+.profile-photo {
+
+  width: 120px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  border: 3px solid #fff;
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+
+}
+
+h1 {
+
+  margin: 10px 0 5px;
+
+}
+
+section {
+
+  padding: 20px;
+
+}
+
+button {
+
+  padding: 10px 20px;
+
+  background: #ff85a1;
+
+  border: none;
+
+  color: white;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #ff5c85;
+
+}
